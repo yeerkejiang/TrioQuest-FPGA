@@ -1,0 +1,39 @@
+# Vivado & Xilinx generated artifacts
+.Xil/
+build/
+project/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.vcd
+*.bit
+*.bin
+*.mcs
+*.prm
+*.ltx
+*.dcp
+*.rpt
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+clockInfo.txt
+dfx_runtime.txt
+tight_setup_hold_pins.txt
+xsim.dir/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

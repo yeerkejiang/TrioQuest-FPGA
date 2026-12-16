@@ -1,0 +1,4 @@
+# Optional accelerators for tools/ethernet_preview.py.
+# The tool also runs with Python's built-in tkinter alone (no third-party packages required).
+numpy>=1.24
+pillow>=10.0
